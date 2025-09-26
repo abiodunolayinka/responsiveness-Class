@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Source Code Pro", monospace;
+}
+
+.section1 {
+  height: 905px;
+  display: flex;
+}
+.section1-content1 {
+  background-color: #f4f4f4;
+  width: 100%;
+}
+.hamburger-menu {
+  display: none;
+}
+
+header {
+  min-width: 75%;
+  display: flex;
+  gap: 83px;
+  align-items: center;
+  margin-bottom: 85px;
+}
+ul {
+  display: flex;
+  gap: 26px;
+  list-style: none;
+  font-size: 22px;
+  font-weight: 250;
+  color: black;
+}
+.hero-text {
+  width: 80%;
+  margin: 0 auto;
+}
+.hero-text h1 {
+  font-size: 60px;
+  font-weight: 500;
+  color: black;
+  margin-bottom: 74px;
+  letter-spacing: -0.5px;
+  max-width: 604px;
+}
+.hero-par p {
+  font-size: 16px;
+  font-weight: 400;
+  color: black;
+  margin-bottom: 111px;
+  max-width: 375px;
+}
+button {
+  width: 236px;
+  height: 75px;
+  background-color: #000000;
+  color: white;
+  border: none;
+  border-radius: 2px;
+  font-size: 22px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.section1-content2 {
+  background-image: url(./bg-hero.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  width: 100%;
+  position: relative;
+}
+.man-image > img {
+  width: 100%;
+  height: 100%;
+}
+.man-image {
+  position: absolute;
+  bottom: 0;
+  left: 141px;
+  z-index: 1;
+}
+.code-image > img {
+  width: 100%;
+  height: 100%;
+}
+.code-image {
+  position: absolute;
+  bottom: 50px;
+  left: -200px;
+}
+.caution-image {
+  position: absolute;
+  bottom: -104px;
+  right: 85.66px;
+  z-index: 3;
+}
+@media screen and (max-width: 1200px) {
+  .hero-par p {
+    max-width: 60%;
+  }
+}
+@media screen and (max-width: 900px) {
+  .hero-par p {
+    max-width: 375px;
+  }
+}
+.section1 {     
+  flex-direction: column;
+  height: 100%;
+}
+.section1-content1 {
+  padding-bottom: 82px;
+}
+.code-image {
+  left: -80px;
+}
+.section1-content2 {
+  height: 50vh;
+}
+ul {
+  display: none;
+}
+.hamburger-menu {
+  display: block;
+  cursor: pointer;
+}
+header {
+  justify-content: space-between;
+  width: 95%;
+  margin-bottom: 40px;
+}
+@media screen and (max-width: 425px) {
+  .hero-text {
+    width: 95%;
+  }
+  .hero-text h1 {
+    font-size: 34px;
+    font-weight: 400;
+    margin-bottom: 29px;
+  }
+  .hero-text p {
+    font-size: 12px;
+    margin-bottom: 22px;
+    font-weight: 400;
+    letter-spacing: 0%;
+  }
+}
